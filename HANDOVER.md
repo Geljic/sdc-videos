@@ -1,6 +1,6 @@
 # Handover: sdc-videos
 
-Updated 2026-11-19: first version added as its own page.
+Updated 2026-11-30: RCR draft v8 (adds Daniela) rendered on the PC, not yet published.
 
 ## Start here (paste as the first prompt of the next session)
 > Continue sdc-videos (projects/sdc-videos). Read CLAUDE.md and HANDOVER.md first, then work down "Next" from 1.
@@ -12,6 +12,14 @@ Updated 2026-11-19: first version added as its own page.
 - Publish with the skill: `python3 .claude/skills/video-review-page/publish.py VIDEO --slug rcr --version "draft vN" --dir projects/sdc-videos --owner Simon --section "m:ss Name" ...` (writes videos.json + root index, pushes, waits for Pages).
 
 ## Next (priority order)
+0. **RCR draft v8** (`projects/reel/data/projects/sdc-rcr/renders/sdc-rcr-v8.mp4`, 2:46): Clinton's ask to add Daniela
+   (Administration Support Officer, purple #8055F1) as an addition, not a rewrite. Two new lines after Simon's profile, she joins
+   the group shots (Simon moved to the end of each row so his pointing hand clears her), Nick has glasses (new `person glasses=1`).
+   v7's two re-voiced clips and "no sound effects" are now in the Reel project (`sfx=0`), bed `media/sdc-rcr-bed-v8-no-lead.wav`
+   (music-craft `songs/sdc-rcr-bed-v8.toml` on ZimaOS, outro 8 bars). Checks: vo-coverage, vo-final-check, earshot, 2 blind-critic
+   rounds (remaining notes are v7 layout Clinton accepted). Publish needs Simon's go (public page, Daniela's name):
+   `publish.py ... --slug rcr --version "draft v8"` with sections 0:00 Title, 0:02 project, 0:15 together, 0:25 RCR, 0:35 roles,
+   0:42 R/C/R, 0:55 Hardika, 1:07 Kota, 1:17 Nick, 1:25 Simon, 1:34 Daniela, 1:49 benefit, 2:06 one team, 2:17 quotes, 2:41 end.
 1. **Manager's notes on draft v6** of `rcr/`: paste them → `python3 .claude/skills/video-review-page/note-frames.py notes.md VIDEO OUT/` → fix in Reel (`data/projects/sdc-rcr`) → voice/coverage checks → render → publish.py with the next version.
 2. **Share the `video-review-page` skill with the SDC team** (Simon's ask): zip it or add it to this repo under `skill/`; Simon hadn't picked which.
 
@@ -24,6 +32,7 @@ Updated 2026-11-19: first version added as its own page.
 - `CLAUDE.md`: rules. `index.html`: list of videos. `<slug>/index.html` + `video.mp4` + `poster.jpg`.
 
 ## History
+- 2026-11-30: RCR draft v8 rendered (Daniela added); Reel project caught up with v7.
 - 2026-11-19: first version published as `rcr-v1/`.
 - 2026-11-18: project created; RCR video v3 published; v4 after the manager's notes, published with the video-review-page skill.
 
